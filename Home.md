@@ -1,5 +1,5 @@
 ---
-#### Over time this information will slowly be moving to [hamstoo.com](hamstoo.com).
+### Over time this information will slowly be moving to [hamstoo.com](hamstoo.com).
 ---
 
 Welcome to the fcrimins.github.io wiki!
