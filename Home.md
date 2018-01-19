@@ -1,3 +1,7 @@
+---
+#### Over time this information will slowly be moving to [hamstoo.com](hamstoo.com).
+---
+
 Welcome to the fcrimins.github.io wiki!
 
 * Articles: https://web.kamihq.com/web/viewer.html
