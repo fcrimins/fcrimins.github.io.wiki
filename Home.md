@@ -1,6 +1,6 @@
 ---
 2018-01-17
-### Over time this information will slowly be moving to [hamstoo.com](https://hamstoo.com/)
+### During the not so distant future, this information will slowly be migrating to [hamstoo.com](https://hamstoo.com/)
 ---
 
 Welcome to the fcrimins.github.io wiki!
