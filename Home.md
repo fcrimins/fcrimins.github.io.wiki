@@ -1,5 +1,5 @@
 ---
-### 2018-01-17
+2018-01-17
 ### Over time this information will slowly be moving to [hamstoo.com](https://hamstoo.com/)
 ---
 
