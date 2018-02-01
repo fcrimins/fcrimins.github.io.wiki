@@ -1,3 +1,5 @@
+https://alvinalexander.com/scala/akka-actor-how-to-send-message-wait-for-reply-ask
+> returns an answer using sender ! "Fred".
 
 Fred society .com
 
