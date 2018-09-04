@@ -1,1 +1,1 @@
-These notes have been relocated [here](https://hamstoo.com/my-marks/VuXSGIfpMOjYzlk7?z=giwi)
+These notes have been relocated [here](https://hamstoo.com/my-marks/VuXSGIfpMOjYzlk7?z=giwi).
