@@ -14,7 +14,7 @@ Welcome to the fcrimins.github.io wiki!
 * [[Data Science]]
 * [[Statistics and Statistical Techniques]] (kws: quant)
 * [[Big Data Architecture]] (kws: Hadoop, Spark, MongoDB, Cassandra)
-* [[Interview Questions]]
+* [[Interview Outline]]
 
 <br>
 
