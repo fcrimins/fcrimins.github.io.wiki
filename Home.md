@@ -1,9 +1,18 @@
+## Welcome to the fcrimins.github.io wiki!
+
 ---
-2018-01-17
-### During the not so distant future, this information will slowly be migrating to [hamstoo.com](https://hamstoo.com/)
+2020-06-04
+### Code Samples
+
+* Simple mean-variance portfolio optimizer (Python): https://github.com/fcrimins/optimizer
+* Simple backtesting simulator (Python): https://github.com/fcrimins/simulator
+
 ---
 
-Welcome to the fcrimins.github.io wiki!
+2018-01-17
+### During the not so distant future, this information will slowly be migrating to [hamstoo.com](https://hamstoo.com/)
+
+---
 
 * Articles: https://web.kamihq.com/web/viewer.html
 
