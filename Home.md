@@ -6,6 +6,7 @@
 
 * Simple mean-variance portfolio optimizer (Python): https://github.com/fcrimins/optimizer
 * Simple backtesting simulator (Python): https://github.com/fcrimins/simulator
+* Hamstoo shared code including data streaming DSL (Scala): https://github.com/Hamstoo/data-model
 
 ---
 
