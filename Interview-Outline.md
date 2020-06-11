@@ -33,6 +33,11 @@
 8. Take candidate out for dinner as final step before offer per [here](https://twitter.com/mikemakowsky/status/1226616076341055489?s=09).
     1. Gives candidate chance to signal interest.
     2. "Informal conversation is where assholes out themselves as such on both sides"
+9. "Additive contribution" via here: https://hamstoo.com/my-marks/ABw8j2l94b4G5bVu-Two_Powerful_Ways_Managers_Can_Curb_Implicit_Biases
+    * > two, small — but more powerful — ways managers can block bias: First, by closely examining and broadening their definitions of success, and second, by asking what each person adds to their teams, what we call their "additive contribution."
+    * > We need to ask questions that help us determine how a person adds to the portfolio of experiences and skills across our entire team. Focusing on additive contribution
+    * > Run a gap analysis. Ask, "What skills and experiences am I missing on my team that this person has?"  Be careful not to focus on one-dimensional characteristics.
+    * > Consider their journey. Ask, "What has this person learned from her experiences? Can she take risks and persevere through difficulties?" We often perceive being quickly promoted as an indicator of someone's talent. But using this criteria might lead you to overlook the *value of grit and perseverance*. If a person took a risk and it did not pay off, for example, they may have learned *more* than a person who took a safer path.
 
 ---
 
@@ -47,6 +52,9 @@
 ### Traits (Dimensions)
 
 1. Work ethic, "burning the midnight oil," feeling of ownership
+    * Per the above: Don't overlook the value of grit and perseverance.
+      * Describe a time when you took a risk and it did not pay off.  What did you learn from that experience?
+      * Per Mike: there is value in someone who has taken the wrong path many times.
     * How many hours do you typically work per week?
     * When you start a new project, how do you typically begin?  Do you ask a lot of questions or prefer to try to figure out things yourself?
     * Is this person a "bare minimum" kind of worker?  Ask for an example of where he/she had to meet a deadline.
@@ -201,6 +209,8 @@
       * Review the rules in your security groups regularly, and ensure that you apply the principle of least privilege (POLP), only open up permissions that you require.
       * Disable password-based logins for instances launched from your AMI. Passwords can be found or cracked, and are a security risk.
         * **What's more secure, password-based login or key-based login?**  Why?
+    * What is the difference between EBS and EFS?
+      * > EBS is a block storage, EFS is a file system. They have different characteristics as they serve different roles. EBS is most commonly used as root volume for the instances and as such provides much higher IOPS and throughput than EFS. You could observe that in your test when "dd" command had been able to write data at a 460 MB/s \[with EBS]. On the other hand, EFS can be used as a web serving and content management and it can be mounted on multiple instances. AWS EFS throughput results directly from its size and is dynamically scalable. Per every 1 GB of data 50 KiB/s of throughput is provided. During your tests, "dd" command has been able to write down at 208 kB/s maximum speed \[to EFS].
 12. Docker
     * What is the difference between the COPY and ADD commands in a Dockerfile?
       * Although ADD and COPY are functionally similar, generally speaking, COPY is preferred.  That’s because it's more transparent than ADD. COPY only supports the basic copying of local files into the container, while ADD has some features (like local-only tar extraction and remote URL support) that are not immediately obvious. Consequently, the best use for ADD is local tar file auto-extraction into the image, as in ADD rootfs.tar.xz /.
@@ -245,7 +255,7 @@
     * wc - How do you count the number of lines in a file?
 17. [Data Science](https://mail.google.com/mail/u/3/#inbox/FMfcgxwCgfxvbhkzxGZsVLNpRpxgwflV)
     * What is the difference between correlation and cointegration?  [This article](https://marginalrevolution.com/marginalrevolution/2019/12/the-u-s-public-debt-valuation-puzzle-uh-oh.html) reminded me of this question.
-    * Some question about multiple comparisons or false discover rate?
+    * Some question about multiple comparisons or false discovery rate?
     * What does Hadoop stand for?  A: Nothing; it was the name of the inventor's kid's stuffed elephant toy.
     * What does YAHOO stand for?  A: Yet Another Hierarchical Officious Oracle
 18. Misc. / Investing
