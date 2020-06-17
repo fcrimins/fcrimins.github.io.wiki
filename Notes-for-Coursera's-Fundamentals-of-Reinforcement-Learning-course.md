@@ -1,4 +1,4 @@
-[< Back)(https://github.com/fcrimins/fcrimins.github.io/wiki)
+[< Back](https://github.com/fcrimins/fcrimins.github.io/wiki)
 
 ---
 
