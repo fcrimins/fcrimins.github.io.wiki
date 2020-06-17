@@ -37,6 +37,7 @@
 <br>
 
 * [[Machine Learning Notes]]
+  * [[Notes for Coursera's Fundamentals of Reinforcement Learning course]]
   * [[Recommender Systems]]
   * [[Notes for Geoff Hinton's Coursera ML course]]
   * [[Computer Vision]] (kws: CNN, OCR)
