@@ -8,3 +8,8 @@ From: file:///C:/users/fred/Documents/tech%20papers/RLbook2018_sutton_and_barto.
 explore and to exploit with any single action selection, one often refers to the “conflict” between exploration and exploitation. (p. 26)
 * > As noted earlier, we often encounter reinforcement learning problems that are effectively nonstationary. In such cases it makes sense to give more weight to recent rewards than to long-past rewards. (p. 32)
 * > All the methods we have discussed so far are dependent to some extent on the initial action-value estimates, Q1(a) \[action a "quality"]. In the language of statistics, these methods are biased by their initial estimates. For the sample-average methods, the bias disappears once all actions have been selected at least once, but for methods with constant &alpha; \[update step size], the bias is permanent, though decreasing over time as given by (2.6). In practice, this kind of bias is usually not a problem and can sometimes be very helpful. The downside is that the initial estimates become, in effect, a set of parameters that must be picked by the user, if only to set them all to zero. (p. 34)
+
+### [Upper-Confidence Bound (UCB) Action Selection](https://www.coursera.org/learn/fundamentals-of-reinforcement-learning/lecture/gaarM/upper-confidence-bound-ucb-action-selection)
+
+* Rather than &epsilon;-greedy, in those &epsilon; fraction of the times when the highest expected value action is not chosen, don't choose from the others evenly.  Instead choose based on an "upper bound" estimate of how good the other actions might be.
+* argmax[Q_t(a) + c * sqrt(ln(t) / <# times action a taken>)]
