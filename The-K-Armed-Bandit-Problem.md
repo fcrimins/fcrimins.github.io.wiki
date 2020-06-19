@@ -13,3 +13,7 @@ explore and to exploit with any single action selection, one often refers to the
 
 * Rather than &epsilon;-greedy, in those &epsilon; fraction of the times when the highest expected value action is not chosen, don't choose from the others evenly.  Instead choose based on an "upper bound" estimate of how good the other actions might be.
 * argmax[Q_t(a) + c * sqrt(ln(t) / <# times action a taken>)]
+
+### [Jonathan Langford: Contextual Bandits for Real World Reinforcement Learning](https://www.coursera.org/learn/fundamentals-of-reinforcement-learning/lecture/GkDVA/jonathan-langford-contextual-bandits-for-real-world-reinforcement-learning)
+
+* [Tutorial on Contextual Bandits](https://hunch.net/~rwil/)
