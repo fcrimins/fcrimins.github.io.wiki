@@ -17,5 +17,5 @@ explore and to exploit with any single action selection, one often refers to the
 ### [Jonathan Langford: Contextual Bandits for Real World Reinforcement Learning](https://www.coursera.org/learn/fundamentals-of-reinforcement-learning/lecture/GkDVA/jonathan-langford-contextual-bandits-for-real-world-reinforcement-learning)
 
 * [Tutorial on Contextual Bandits](https://hunch.net/~rwil/)
-* [Azure Cognitive Services Personalizer](http://aka.ms/personalizer)
+* [Azure Cognitive Services Personalizer](http://aka.ms/personalizer) (won some award: http://sigai.acm.org/awards/industry_award.html)
 * Algos behind personalizer service: [Vowpal Wabbit CB algs](http://vowpalwabbit.org)
