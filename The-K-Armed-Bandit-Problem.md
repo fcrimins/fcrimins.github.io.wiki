@@ -23,3 +23,5 @@ explore and to exploit with any single action selection, one often refers to the
 * Algos behind personalizer service: [Vowpal Wabbit CB algs](http://vowpalwabbit.org)
 
 ### Weekly Reading: Chapter 2 summary (pp 42-43)
+
+* "The &epsilon;-greedy methods choose randomly a small fraction of the time, whereas UCB methods choose deterministically but achieve exploration by subtly favoring at each step the actions that have so far received fewer samples." (p 42)
