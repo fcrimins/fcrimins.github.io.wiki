@@ -2,7 +2,9 @@
 
 ---
 
-From: file:///C:/users/fred/Documents/tech%20papers/RLbook2018_sutton_and_barto.pdf
+### Textbook: file:///C:/users/fred/Documents/tech%20papers/RLbook2018_sutton_and_barto.pdf
+
+### Weekly Reading: Chapter 2-2.7 (pp 25-36)
 
 * > Exploitation is the right thing to do to maximize the expected reward on the one step, but exploration may produce the greater total reward in the long run. ... Reward is lower in the short run, during exploration, but higher in the long run because after you have discovered the better actions, you can exploit them many times. Because it is not possible both to
 explore and to exploit with any single action selection, one often refers to the “conflict” between exploration and exploitation. (p. 26)
@@ -19,3 +21,5 @@ explore and to exploit with any single action selection, one often refers to the
 * [Tutorial on Contextual Bandits](https://hunch.net/~rwil/)
 * [Azure Cognitive Services Personalizer](http://aka.ms/personalizer) (won some award: http://sigai.acm.org/awards/industry_award.html)
 * Algos behind personalizer service: [Vowpal Wabbit CB algs](http://vowpalwabbit.org)
+
+### Weekly Reading: Chapter 2 summary (pp 42-43)
