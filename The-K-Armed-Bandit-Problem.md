@@ -26,3 +26,7 @@ explore and to exploit with any single action selection, one often refers to the
 
 * "The &epsilon;-greedy methods choose randomly a small fraction of the time, whereas UCB methods choose deterministically but achieve exploration by subtly favoring at each step the actions that have so far received fewer samples." (p 42)
 * "Despite their simplicity, in our opinion the methods presented in this chapter can fairly be considered the state of the art. ... special kind of action value called a *Gittins index* \[an instance of a Bayesian method, which assume a known initial distribution] ... neither the theory nor the computational tractability of this approach appear to generalize ... In general, the update computations can be very complex, but for certain special distributions (called *conjugate priors*) they are easy. One possibility is to then select actions at each step according to their *posterior* probability of being the best action"
+
+### Week 2 weekly reading: Chapter 3, Finite Markov Decision Processes
+
+### Week 3 weekly reading: For this week, read Chapter 3.5 - 3.8 (pages 58-67) in Reinforcement Learning: An Introduction.
