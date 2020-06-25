@@ -1,5 +1,8 @@
 [[< Back | Notes for Coursera's Fundamentals of Reinforcement Learning course]]
 
+* https://www.coursera.org/learn/fundamentals-of-reinforcement-learning/
+* https://www.coursera.org/learn/fundamentals-of-reinforcement-learning/supplement/cyM3D/weekly-reading
+
 ---
 
 ### Textbook: file:///C:/users/fred/Documents/tech%20papers/RLbook2018_sutton_and_barto.pdf
