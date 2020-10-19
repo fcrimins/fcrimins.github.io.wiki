@@ -15,7 +15,7 @@
     * (ask those 2 questions explicitly)
 3. From Gil: http://www.greenhouse.io/recruiting and https://newtonsoftware.com/
     * ~~Li says http://indeed.com is good (confirmed [here](https://zety.com/blog/best-job-search-sites))~~ - no!
-    * Peter Friedman (at Integra Advisors) says: GQR and the Options Group ("head shops")
+    * Peter says: GQR and the Options Group ("head shops")
 4. **Great** summary article on how to hire well: https://www.toptal.com/freelance/in-search-of-the-elite-few-finding-and-hiring-the-best-developers-in-the-industry
     * "The best developers don’t waste time committing to memory that which can easily be found in a language specification or API document. Moreover, learning a new language, technology, or design pattern is a relatively trivial exercise for a strong developer"
     * "intentionally beginning the interview process with a prescreen by a non-technical staff member"
@@ -38,6 +38,15 @@
     * > We need to ask questions that help us determine how a person adds to the portfolio of experiences and skills across our entire team. Focusing on additive contribution
     * > Run a gap analysis. Ask, "What skills and experiences am I missing on my team that this person has?"  Be careful not to focus on one-dimensional characteristics.
     * > Consider their journey. Ask, "What has this person learned from her experiences? Can she take risks and persevere through difficulties?" We often perceive being quickly promoted as an indicator of someone's talent. But using this criteria might lead you to overlook the *value of grit and perseverance*. If a person took a risk and it did not pay off, for example, they may have learned *more* than a person who took a safer path.
+10. From Ed (2020-6-20):
+    > * Score each person 1-5 on 4 different dimensions
+    > * Skip the "tell me about yourself" or "walk me through your resume" part of the interview b/c it wastes time
+    > * 1. tech skills, what tech does candidate enjoy
+    > * 2. coding walkthrough, code a little together, does the candidate think in terms of abstractions?
+    > * 3. communication & collaboration
+    > * 4. project fit, interest in space/business
+11. [On Inteviewing Programmers](https://thecobraeffect.blogspot.com/2020/07/interviewing-programmers.html?m=1)
+    * > As far as I'm concerned, this is The Answer.  Accept that there are different perspectives on competence, and evaluate candidates based on their criteria.  Ask them "What makes you think you could contribute around here?"  and then listen to them.  Mentally add "1-2 weeks of focused study on what we're doing, plus access to us, and the Internet" to your evaluation.  Realize that most of your actual work isn't that hard.  Presto, candidates galore.
 
 ---
 
@@ -70,6 +79,7 @@
     * How many job transitions in last 10 years?
     * Where do you want to be in 5 years?
 3. General "techiness" / **technical curiosity** / willingness to learn
+    * "The strategic interview question that **weeds out the know-it-alls**... Huang even has an interview question that gets to the heart of overconfidence: He asks people to rate their knowledge of technology trends on a scale of 1 to 10. He doesn't believe anyone who answers with a 9 or a 10, because no one can know everything." \[https://www.businessinsider.com/hiring-manager-google-amazon-says-shes-always-wary-of-candidates-with-one-red-flag-personality-trait-2019-4]
     * What would you consider your technical specialty (if you had to pick)?
     * **Which tech blogs do you read?**
       * How do you keep up-to-date with tech trends?
@@ -105,8 +115,12 @@
     * What is *memoization* and how do you do it in Python?  A: `functools.lru_cache`
     * PySpark - What is the difference between `cache` and `persist`?  A: `cache` just stores to memory while `persist` stores to disk
       * We should have another question about why proper usage of `cache` is a leaky abstraction--and what that proper usage really is.
-5. Problem solving / math
+5. Problem solving / math / puzzles / logic problems
+    * [The Cornered Circle Puzzle](https://mindyourdecisions.com/blog/2020/06/08/the-cornered-circle-puzzle/)
+      * Find the ratio of `a/b`
+      * ![asdf](https://i1.wp.com/mindyourdecisions.com/blog/wp-content/uploads/2020/04/cornered-circle-preview-600.png?w=600&ssl=1)
     * *What's the most difficult bug you've ever had to track down?*
+    * [Quant Interview Job Questions & Answers](http://www.streetofwalls.com/finance-training-courses/quantitative-hedge-fund-training/quant-interview-questions-answers/)
     * Area inside the 1-3-4 rectangle: https://mindyourdecisions.com/blog/2019/12/16/what-is-the-area-inside-the-rectangle/
     * What's the derivative of the sigmoid function? A: `f'(y) = y(1-y)`
     * Explain SVNs ("greatest difference")
@@ -283,6 +297,18 @@ https://github.com/LeverData/wiki/wiki/Interview-Outline (scale 0 to 4)
 14. Attention to detail:
 15. SQL:
 ```
+
+---
+
+### Programming Test Questions
+
+1. Find a duplicate, Space Edition™.
+    * We have a list of integers, where:
+      * The integers are in the range `1..n`
+      * The list has a length of `n+1`
+    * It follows that our list has at least one integer which appears at least twice. But it may have several duplicates, and each duplicate may appear more than twice.
+    * Write a function which finds an integer that appears more than once in our list. (If there are multiple duplicates, you only need to find one of them.)
+    * We're going to run this function on our new, super-hip MacBook Pro With Retina Display™. Thing is, the damn thing came with the RAM soldered right to the motherboard, so we can't upgrade our RAM. So we need to optimize for space!
 
 ---
 
