@@ -22,6 +22,7 @@
 * 2020-10-17 [Emerging Architectures for Modern Data Infrastructure - A16Z](https://hamstoo.com/my-marks/kDStszcoIC02FXle-Emerging_Architectures_for_Modern_Data_Infrastructure)
 * 2020-12-23 [Vaex: A DataFrame with super strings | by Maarten Breddels | Towards Data Science](https://hamstoo.com/my-marks/7CyDMDogaSom4x2S-Vaex_A_DataFrame_with_super_strings_by_Maarten_Breddels_Towards_Data_Science)
 * 2020-12-11 [Stream All the Things: Architectures for Data that Never Ends](https://hamstoo.com/my-marks/SZkV5yNDACjO6wGk-Stream_All_The_Things)
+* 2020-10-02 [Resilience and Vibrancy: The 2020 Data & AI Landscape – Matt Turck](https://hamstoo.com/my-marks/lBDaNTVPIsyjbweT-Resilience_and_Vibrancy_The_2020_Data_AI_Landscape_Matt_Turck)
 
 ### 4 stars
 
