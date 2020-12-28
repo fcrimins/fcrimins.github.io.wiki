@@ -1,4 +1,4 @@
-## Welcome to the fcrimins.github.io wiki!
+## Welcome to the fwiki!
 
 ---
 ### Chronological
