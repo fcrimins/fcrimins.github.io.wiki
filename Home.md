@@ -9,7 +9,9 @@
 * Hamstoo shared code including data streaming DSL (Scala): https://github.com/Hamstoo/data-model
 
 ---
+* [[2020-12-28 Notes on LinkedIn Data Platform with Carl Steinbach]]
 
+---
 2018-01-17
 ### During the not so distant future, this information will slowly be migrating to [hamstoo.com](https://hamstoo.com/)
 
