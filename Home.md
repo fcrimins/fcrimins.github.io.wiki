@@ -10,6 +10,7 @@
 
 ---
 * [[2020-12-28 Notes on LinkedIn Data Platform with Carl Steinbach]]
+* [[2020.12.02 Notes on How to Negotiate Your Job Offer with Prof. Deepak Malhotra]]
 
 ---
 2018-01-17
