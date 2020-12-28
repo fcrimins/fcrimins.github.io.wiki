@@ -46,7 +46,7 @@
   * Provide dataset API as opposed to file system API, avoid monolithic write locks
   * Think in terms of datasets & partitions rather than directories & files (move the thinking up one level of abstraction)
   * Another problem with filesystem based approach is permissioning, ACLs, can't grant access to a subset of columns (record-oriented API column level, row level access control policies)
-* New: Azure Blob Storage (shared data, ABS) + Azure DL Storage (user home dirs, ADLS)
+* New: Azure Blob Storage (shared data, ABS) + Azure Data Lake Storage (user home dirs, ADLS)
   * Map from dataset names to ABS (FWC - similar to S3)
   * Monitoring latency from client side very important in cloud to prevent/identify abusive clients quickly (the client software notifies central command if a client is being abusive)
   * Spark on YARN - so people don't spin up individual clusters => utilization rates of 90% (vs. 20-30% typical)
