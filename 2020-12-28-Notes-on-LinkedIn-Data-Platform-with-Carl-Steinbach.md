@@ -19,7 +19,7 @@
   * Presto ~ Vertica or Greenplum
   * Runs everything as `prestouser` (unlike Spark/Hive/PIG which run as individual userId) but then superimposes authentication/authorization roles on top
   * This implies that UDFs (user defined SQL functions) can't be added w/out vetting in Presto
-  * So if you're comfortable with SQL (and its standard built-in UDFs) then there's no reason not to use Presto
+  * **So if you're comfortable with SQL (and its standard built-in UDFs) then there's no reason not to use Presto**
 * Spark is more efficient caching data to memory as opposed to caching to disk as MR does
   * MR designers knew that this "forced materialization" to disk was a performance problem but they erred on the side of recoverability (persistence) if jobs failed
   * Another issue with MR was that it only allowed 1 reduce stage per map job, which was a problem
@@ -37,8 +37,8 @@
   * Decouple schema/API of a dataset from its actual implementation (i.e. views on top of HDFS)
   * Hide details of HDFS/Hadoop/Spark
     * File formats, cluster where a query executes, how a dataset is partitioned
-    * FWC - This is like my "SQL on top of simple directory of files with intermediate cache files" idea
-  * Through a service maintain a mapping from a particular dataset name to location/file-format/exec-cluster
+    * FWC - This is like my "*SQL on top of simple directory of files with intermediate cache files*" idea
+  * **Through a service maintain a mapping from a particular dataset name to location/file-format/exec-cluster**
   * All public data has to be accessed through Dali APIs now as they migrate to Azure
 * Manage client side dependencies in more controlled fashion
   * For example, "physical"/hardware system level dependencies are implemented as VPN (so can see who is accessing data and how)
