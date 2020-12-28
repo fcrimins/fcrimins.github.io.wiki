@@ -12,9 +12,9 @@
 
 ### Chronological
 
-* [[2020.12.28 Notes on LinkedIn Data Platform with Carl Steinbach]]
-* [[2020.12.02 Notes on How to Negotiate Your Job Offer with Prof. Deepak Malhotra]]
+* 5 stars: [[2020.12.28 Notes on LinkedIn Data Platform with Carl Steinbach]]
 * [[2020.12.21 Spring-based regression with different spring strengths during training vs. prediction/inference]]
+* 5 stars: [[2020.12.02 Notes on How to Negotiate Your Job Offer with Prof. Deepak Malhotra]]
 
 ### 5 stars
 
