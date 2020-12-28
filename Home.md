@@ -9,9 +9,20 @@
 * Hamstoo shared code including data streaming DSL (Scala): https://github.com/Hamstoo/data-model
 
 ---
+
+### Chronological
+
 * [[2020.12.28 Notes on LinkedIn Data Platform with Carl Steinbach]]
 * [[2020.12.02 Notes on How to Negotiate Your Job Offer with Prof. Deepak Malhotra]]
 * [[2020.12.21 Spring-based regression with different spring strengths during training vs. prediction/inference]]
+
+### 5 stars
+
+* 
+
+### 4 stars
+
+* [Data Catalogs Are Dead; Long Live Data Discovery - Monte Carlo Data](https://hamstoo.com/my-marks/jSziWosvc1UgQI9d-Data_Catalogs_Are_Dead_Long_Live_Data_Discovery_Monte_Carlo_Data)
 
 ---
 2018-01-17
