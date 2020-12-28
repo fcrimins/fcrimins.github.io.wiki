@@ -23,7 +23,7 @@
 
 ### 4 stars
 
-* [Data Catalogs Are Dead; Long Live Data Discovery - Monte Carlo Data](https://hamstoo.com/my-marks/jSziWosvc1UgQI9d-Data_Catalogs_Are_Dead_Long_Live_Data_Discovery_Monte_Carlo_Data)
+* 2020-12-16 [Data Catalogs Are Dead; Long Live Data Discovery - Monte Carlo Data](https://hamstoo.com/my-marks/jSziWosvc1UgQI9d-Data_Catalogs_Are_Dead_Long_Live_Data_Discovery_Monte_Carlo_Data)
 
 ---
 2018-01-17
