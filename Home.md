@@ -1,15 +1,6 @@
 ## Welcome to the fcrimins.github.io wiki!
 
 ---
-2020-06-04
-### Code Samples
-
-* Simple mean-variance portfolio optimizer (Python): https://github.com/fcrimins/optimizer
-* Simple backtesting simulator (Python): https://github.com/fcrimins/simulator
-* Hamstoo shared code including data streaming DSL (Scala): https://github.com/Hamstoo/data-model
-
----
-
 ### Chronological
 
 * 5 stars: [[2020.12.28 Notes on LinkedIn Data Platform with Carl Steinbach]]
@@ -28,6 +19,14 @@
 ### 4 stars
 
 * 2020-12-16 [Data Catalogs Are Dead; Long Live Data Discovery - Monte Carlo Data](https://hamstoo.com/my-marks/jSziWosvc1UgQI9d-Data_Catalogs_Are_Dead_Long_Live_Data_Discovery_Monte_Carlo_Data)
+
+---
+2020-06-04
+### Code Samples
+
+* Simple mean-variance portfolio optimizer (Python): https://github.com/fcrimins/optimizer
+* Simple backtesting simulator (Python): https://github.com/fcrimins/simulator
+* Hamstoo shared code including data streaming DSL (Scala): https://github.com/Hamstoo/data-model
 
 ---
 2018-01-17
