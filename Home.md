@@ -18,7 +18,8 @@
 
 ### 5 stars
 
-* 
+* [The Grand Unified Theory of Software Architecture - danuker | freedom & tech](https://hamstoo.com/my-marks/6C2XfLhlsFCoNIRk-The_Grand_Unified_Theory_of_Software_Architecture_danuker_freedom_tech)
+* 2020-10-17 [Emerging Architectures for Modern Data Infrastructure - A16Z](https://hamstoo.com/my-marks/kDStszcoIC02FXle-Emerging_Architectures_for_Modern_Data_Infrastructure)
 
 ### 4 stars
 
