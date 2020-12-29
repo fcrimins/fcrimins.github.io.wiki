@@ -1,6 +1,6 @@
 ## Welcome to the fwiki!
 
-![asdf](https://github.com/fcrimins/fcrimins.github.io/wiki/resources/20201229_venn_compsci_math_biz_intersection.png)
+![asdf](https://github.com/fcrimins/fcrimins.github.io/wiki/resources/20201229_venn_compsci_math_biz_intersection.png =250x)
 
 ---
 ### Chronological
