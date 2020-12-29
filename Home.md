@@ -23,6 +23,7 @@
 ### 4 stars
 
 * 2020-12-16 [Data Catalogs Are Dead; Long Live Data Discovery - Monte Carlo Data](https://hamstoo.com/my-marks/jSziWosvc1UgQI9d-Data_Catalogs_Are_Dead_Long_Live_Data_Discovery_Monte_Carlo_Data)
+* 2020-12-29 [Data Mesh Principles and Logical Architecture](https://hamstoo.com/my-marks/cBWPoDhotOccD9z1-Data_Mesh_Principles_and_Logical_Architecture) (Smart Data Library)
 
 ---
 2020-06-04
