@@ -32,3 +32,5 @@ Then you would call `List.nCopies(10, "Fred")` instead of `Collections.nCopies(1
 `frenchGreeting.greetSomeone("Fred");` [https://docs.oracle.com/javase/tutorial/java/javaOO/anonymousclasses.html]
 
 https://stackoverflow.com/questions/20258679/mongo-possible-in-query-to-project-subfield-to-top-level
+
+Fred's Red - Mendocino County Red Wine
