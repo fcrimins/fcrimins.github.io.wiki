@@ -186,7 +186,7 @@
       * Inflexibility.
       * Unrealistic answers.
       * **Uncomfortable with regular duties.** Managers have to handle difficult responsibilities, like delegating tasks and giving negative performance reviews to employees who don’t reach their goals. Candidates who seem uncomfortable with these kinds of duties mightn’t be suited for the role
-11. AWS/DevOps ([here](https://www.edureka.co/blog/interview-questions/top-aws-architect-interview-questions-2016/) and [here](https://github.com/LeverData/wiki/wiki/resources/top_aws_architect_interview_questions_2019.txt))
+11. AWS/DevOps ([here](https://www.edureka.co/blog/interview-questions/top-aws-architect-interview-questions-2016/))
     * Name as many CI/CD platforms as you can.
       * Jenkins, TravisCI, TeamCity, CircleCI (https://stackify.com/top-continuous-integration-tools/)
     * How are stopping and terminating EC2 instances different from each other?
@@ -315,4 +315,4 @@ https://github.com/fcrimins/fcrimins.github.io/wiki/Interview-Outline (scale 0 t
 
 ---
 
-![asdf](https://github.com/LeverData/wiki/wiki/resources/resume_comic.png)
+![asdf](http://stevehanov.ca/blog/resume_comic.png)
