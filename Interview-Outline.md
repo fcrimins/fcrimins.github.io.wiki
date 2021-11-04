@@ -1,13 +1,3 @@
-[[Recruiting Notes from 20181022 call]]
-
-[Lever Data Recruiting folder on Dropbox](https://www.dropbox.com/home/Lever%20Public/Recruiting)
-
-[[Recruiting Sources]]
-
-[Lever Data, HackerRank test](https://www.hackerrank.com/work/tests/382428/questions)
-
----
-
 ### General guidance
 
 1. Only hire people smarter than you. - Gil
@@ -280,7 +270,7 @@
 Example evaluation table:
 
 ```
-https://github.com/LeverData/wiki/wiki/Interview-Outline (scale 0 to 4)
+https://github.com/fcrimins/fcrimins.github.io/wiki/Interview-Outline (scale 0 to 4)
 1. Work ethic:
 2. Interest:
 3. Techiness: 4
